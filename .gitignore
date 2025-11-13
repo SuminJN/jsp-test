@@ -141,7 +141,8 @@ hs_err_pid*
 replay_pid*
 
 ### Maven ###
-target/
+target/*
+target/**/*
 !target/root.war
 pom.xml.tag
 pom.xml.releaseBackup
